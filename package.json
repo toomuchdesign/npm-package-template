@@ -43,7 +43,7 @@
   "author": "Andrea Carraro <me@andreacarraro.it>",
   "license": "ISC",
   "devDependencies": {
-    "@changesets/changelog-github": "^2.0.0",
+    "@changesets/changelog-github": "^2.0.1",
     "@changesets/cli": "^3.1.0",
     "@trivago/prettier-plugin-sort-imports": "^6.0.3",
     "@tsconfig/node24": "^24.0.6",
